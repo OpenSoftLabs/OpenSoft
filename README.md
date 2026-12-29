@@ -138,7 +138,7 @@ Our documentation ecosystem contains technical specifications, project informati
 
 Explore our documentation repository:
 
-**[`opensoft-docs`]([https://github.com/OpenSoftLabs](https://github.com/OpenSoftLabs/opensoft-docs))**
+**[`opensoft-docs`]((https://github.com/OpenSoftLabs/opensoft-docs))**
 
 ---
 
